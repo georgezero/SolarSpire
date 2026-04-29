@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Node
+node_modules/
+
+# Roblox/Tooling temp
+*.rbxl.lock
+*.rbxlx.lock
+
+# Editors
+.vscode/
+.idea/
